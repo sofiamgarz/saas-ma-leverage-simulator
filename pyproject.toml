@@ -1,0 +1,16 @@
+[project]
+name = "saas-ma-leverage-simulator"
+version = "1.0.0"
+description = "SaaS M&A cohort retention, EBITDA rationalization, Term Loan B debt schedule, and Monte Carlo leverage simulator."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["backend"]
+testpaths = ["backend/tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
